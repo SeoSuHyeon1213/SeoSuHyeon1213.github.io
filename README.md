@@ -58,7 +58,7 @@
 | 🏝️ [섬의 이야기](https://youtu.be/yTZH1Gy-Mn0) | ![Media Art](https://img.shields.io/badge/Media%20Art-E4405F?style=flat-square) | 2025.04 ~ 05 | 100% / 기획·제작 | After Effects, Resolume Arena |
 | 🌠 [LastNight](https://github.com/SeoSuHyeon1213/LastNight) | ![Game](https://img.shields.io/badge/Game-2E8B57?style=flat-square) | 2026.06 ~ 10 | 100% / 기획·제작 | Unity, Affinity |
 | 🏴‍☠️ [ISLAND SURVIVOR](https://youtu.be/SNWiZgGjCtA) | ![Game](https://img.shields.io/badge/Game-2E8B57?style=flat-square) | 2026.04 ~ 07 | 100% / 기획·제작 | Unity, Affinity |
-| ⚔️ [VR SWORD MASTER](https://youtu.be/yNn9oyLzkqE) | ![VR](https://img.shields.io/badge/VR-0467DF?style=flat-square) | 2026.05 ~ 06 | 100% / 기획·개발 | Unity, Claude Code |
+| ⚔️ [VR SWORD MASTER](https://youtu.be/24siFlQ1Ni0) | ![VR](https://img.shields.io/badge/VR-0467DF?style=flat-square) | 2026.05 ~ 06 | 100% / 기획·개발 | Unity, Claude Code |
 | 🚂 [STEAM JUMP](https://youtu.be/ZNgmrpRHqPk) | ![Game](https://img.shields.io/badge/Game-2E8B57?style=flat-square) | 2026.06 ~ 07 | 100% / 기획·제작 | Unity, Affinity |
 | 🧳 [마음 따라 여행](https://tossminiapp.com/s/NGDrqIzx) | ![App](https://img.shields.io/badge/Apps%20in%20Toss-0064FF?style=flat-square) | 2026.10 | 100% / 기획·제작 | Codex |
 
@@ -143,7 +143,8 @@ XR 기반 서버 모니터링 서비스입니다. 버넥트의 XR 개발 툴 Mak
 
 - **구성:** 기본 4곡을 자동으로 이어 재생하고, 1분마다 배경이 바뀝니다. HMD에 체력바와 콤보 UI를 띄우고, 게임 오버 시 재시작할 수 있습니다.
 - **회고:** 반복감 문제를 해결하려고 로컬 AI로 여러 장르의 곡을 만들었습니다. 플레이 테스트에서 확인된 문제를 기준으로 개선 우선순위를 정했습니다.
-- [영상](https://www.youtube.com/watch?v=yNn9oyLzkqE)
+- [영상](https://youtu.be/24siFlQ1Ni0)
+- [다운로드(Game Jolt)](https://gamejolt.com/games/vrswordmaster/1124497)
 
 </details>
 
